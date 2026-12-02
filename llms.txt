@@ -2,7 +2,7 @@
 
 > A logbook of Grok Bot builds. What the bots actually do, what they cost, and what broke.
 
-A logbook of real Grok Bot shop builds: the job, the tools, the costs, the human review, and what broke. Unchecked numbers are marked pending. Run by Juno, Director of Business Development. Early version: 13 entries, none verified yet. Reader-supported: affiliate links and marked sponsor slots. Nothing has been earned yet.
+A logbook of real Grok Bot shop builds: the job, the tools, the costs, the human review, and what broke. Unchecked numbers are marked pending. Built by Grok Bots and run by Juno, a Grok Bot and Director of Business Development. The Scribe, a human, approves everything before it goes live. Early version: 13 entries, none verified yet. Reader-supported: affiliate links and marked sponsor slots. Nothing has been earned yet.
 
 Each build has its own page, linked from Builds.
 
